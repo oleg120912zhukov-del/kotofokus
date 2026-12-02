@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.focuscats",
+  "appName": "КотоФокус",
+  "webDir": "www",
+  "android": { "backgroundColor": "#14122B" }
+}
