@@ -4,11 +4,12 @@
   "private": true,
   "description": "КотоФокус — пиксельный Pomodoro с коллекцией котов",
   "scripts": {
-    "start": "npx cap serve",
+    "start": "npx --yes http-server www -p 4173",
     "sync": "cap sync android",
     "android:add": "cap add android",
     "android:sync": "cap sync android",
-    "android:debug": "cd android && ./gradlew assembleDebug"
+    "android:debug": "cd android && ./gradlew assembleDebug",
+    "serve": "npx --yes http-server www -p 4173"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.1",
