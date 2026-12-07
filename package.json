@@ -1,17 +1,21 @@
 {
-  "name": "focus-cats",
-  "version": "1.0.0",
+  "name": "kotofokus",
+  "version": "2.0.0",
   "private": true,
+  "description": "КотоФокус — пиксельный Pomodoro с коллекцией котов",
   "scripts": {
-    "assets": "capacitor-assets generate --android",
-    "sync": "cap sync android"
+    "start": "npx cap serve",
+    "sync": "cap sync android",
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:debug": "cd android && ./gradlew assembleDebug"
   },
   "dependencies": {
-    "@capacitor/android": "^6.0.0",
-    "@capacitor/core": "^6.0.0"
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/app": "^6.0.2",
+    "@capacitor/core": "^6.2.1"
   },
   "devDependencies": {
-    "@capacitor/assets": "^3.0.5",
-    "@capacitor/cli": "^6.0.0"
+    "@capacitor/cli": "^6.2.1"
   }
 }
